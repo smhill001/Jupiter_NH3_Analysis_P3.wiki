@@ -12,4 +12,8 @@ The repository has been upgraded to Python 3, but retains a few older Python 2 a
 * NH3_Filter_Library_P3.py
 * PhotLibJup_P3.py
 * Photometry_P3.py
-* 
+* ProfileComparison_P3.py
+* Profiles_P3.py
+* Retrieve_Jup_Atm_P3.py
+* mu_mu0.py
+* plot_TEXES_Groups_P3.py
