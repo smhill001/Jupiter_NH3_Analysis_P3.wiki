@@ -4,7 +4,6 @@ These pages document the code I've developed to support ammonia band (645 nm) ab
 
 The repository has been upgraded to Python 3, but retains a few older Python 2 algorithms for reference. Main codes include:
 * AmmoniaMaps_P3.py
- * test
 * AmmoniaTest_P3.py
 * CH4_EW_Map_Test_P3.py
 * ComputeNetRateJupiter_P3.py
