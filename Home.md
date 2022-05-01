@@ -3,5 +3,13 @@ Welcome to the Jupiter_NH3_Analysis_P3 wiki!
 These pages document the code I've developed to support ammonia band (645 nm) absorption observations in Jupiter's atmosphere. There are other repositories with relevant and supporting code, but this embodies the main analytical code base.
 
 The repository has been upgraded to Python 3, but retains a few older Python 2 algorithms for reference. Main codes include:
-* AmmoniaMaps.py
+* AmmoniaMaps_P3.py
+* AmmoniaTest_P3.py
+* CH4_EW_Map_Test_P3.py
+* ComputeNetRateJupiter_P3.py
+* Dahl_rates_of_change_P3.py
+* Hill_Montoya_Instrument_Comparison.py
+* NH3_Filter_Library_P3.py
+* PhotLibJup_P3.py
+* Photometry_P3.py
 * 
