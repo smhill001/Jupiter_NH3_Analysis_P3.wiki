@@ -3,7 +3,7 @@ Welcome to the Jupiter_NH3_Analysis_P3 wiki!
 These pages document the code I've developed to support ammonia band (645 nm) absorption observations in Jupiter's atmosphere. There are other repositories with relevant and supporting code, but this embodies the main analytical code base.
 
 The repository has been upgraded to Python 3, but retains a few older Python 2 algorithms for reference. Main codes include:
-* **AmmoniaMaps_P3.py** - Produces maps NH3 absorption observations along with supporting direct observation and derived maps. Estimated NH3 absorption equivalent width contours are plotted. 
+* **AmmoniaMaps_P3.py** - Produces maps NH3 absorption observations along with supporting direct observation and derived maps. Estimated NH3 absorption equivalent width contours are plotted. It also can correct for the mean zonal curvature due to limb effects based on a given latitude band. It also plots the meridional profile 
 * **AmmoniaTest_P3.py** - Produces two double plots. First, the top plot created shows of the Jovian albedo overlaid with the CH4 cross section and a fit estimating the continuum albedo. The bottom plot shows the narrowband filters used in Jupiter atmospheric analysis and convolved with the Jovian albedo and the continuum albedo estimate. Second, the top plot shows the albedos of the Galilean satellites and the bottom plot shows those albedos convolved with the narrowband filters.
 * **CH4_EW_Map_Test_P3.py** - This was a first test at retrieving the EW of 889 nm CH4 absorption
 * ComputeNetRateJupiter_P3.py
