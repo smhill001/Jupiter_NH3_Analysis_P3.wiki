@@ -14,6 +14,6 @@ The repository has been upgraded to Python 3, but retains a few older Python 2 a
 * Photometry_P3.py
 * ProfileComparison_P3.py
 * Profiles_P3.py
-* Retrieve_Jup_Atm_P3.py
+* **Retrieve_Jup_Atm_P3.py** - This code uses the 889CH4 in-band and 940nm continuum reference band to estimate cloud height with a simple reflecting layer model. That cloud height is then used with the NH3 645 nm absorption EW to compute the mean NH3 abundance along that line of sight. The code is currently non-quantitative and has many shortcomings, including the non-linearity of the 889 nm absorption due to the saturation of the band.
 * mu_mu0.py
 * plot_TEXES_Groups_P3.py
