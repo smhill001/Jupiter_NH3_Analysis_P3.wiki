@@ -1,3 +1,5 @@
+The scientific approach used for these observations is best described in the current preprint [Hill et al. (2023)](https://arxiv.org/ftp/arxiv/papers/2311/2311.16422.pdf)
+
 * Hill, S. (2021). Experimental Observations of Jupiter in the Optical Ammonia Band at 645 nm. https://ui.adsabs.harvard.edu/abs/2021EPSC...15..260H
 * Hill, S. (2021). Observations of Jupiter in the 645nm Ammonia Absorption Band. https://ui.adsabs.harvard.edu/abs/2021AGUFM.P25D2184H
 * Hill, S., Rogers, J., Irwin, P., & Alexander, C. (2023). Ammonia Retrieval Above Jupiter's Clouds: Accuracy, Consistency, and Accessibility. https://ui.adsabs.harvard.edu/abs/2023DPS....5532507H
