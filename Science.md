@@ -2,7 +2,11 @@
 
 The observational technique uses in-band measurements of methane (619 nm) and ammonia (646 nm) closely spaced in the red region of the optical spectrum. When divided by adjacent continuum measurements and calibrated, one can obtain the opacity in each of these molecular cloud bands above Jupiter's effective cloud tops. Since methane abundance is constant, the opacities can be compared to yield the ammonia abundance. The scientific approach is fully described in the preprint [Hill et al. (2023)](https://arxiv.org/ftp/arxiv/papers/2311/2311.16422.pdf). This reference and additional conference papers are listed in the bibliography below.
 
+## Recent Results
+
 ![AGU Poster](https://github.com/smhill001/Jupiter_NH3_Analysis_P3/blob/main/Hill%20AGU%202023%20Poster%20V4%20-%20big.jpg)
+
+*Poster from the 2023 Fall American Geophysical Union.*
 
 ## Bibliography
 
