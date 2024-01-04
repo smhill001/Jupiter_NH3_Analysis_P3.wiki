@@ -6,7 +6,7 @@ Observational data is available for the 2022-23 apparition and part of the 2023-
 * [Level 3 plots](https://github.com/smhill001/Jupiter_NH3_Analysis_P3/tree/main/Analysis%20Data/L3%20Plots) consists of methane transmission and ammonia transmission. More details can be found in [aareadme_L2.txt](https://github.com/smhill001/Jupiter_NH3_Analysis_P3/blob/main/Analysis%20Data/L3%20Plots/aareadme_plots.txt).
 
 ## Data Processing and Consistency
-
+*Poster from Fall 2023 AAS/EPSC Meeting*
 ![Data Processing and Consistency](https://github.com/smhill001/Jupiter_NH3_Analysis_P3/blob/main/Hill%20EPSC%202023%20Poster%20V1%20-%20big.jpg)
 
 CAUTION: The files included in these directories are actively being produced, revised, and analyzed. Therefore, they are provided without warrantee 
