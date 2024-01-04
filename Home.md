@@ -1,4 +1,7 @@
+## Overview
 On Jupiter, ammonia – in addition to water – forms clouds, precipitates, and evaporates. The main clouds we see are made of ammonia ice, with ‘coloring agents’ that provide sometimes vivid hues. Where ammonia is and isn’t provides a powerful tracer of weather processes on Jupiter, making it important to understand the planet and others like it. Most measurements of ammonia are made using large astronomical facilities or spacecraft with sophisticated computer models. However, because of competition for observing time at large telescope facilities and the limited views of spacecraft, professional observations may only occur a few times a year or only cover part of Jupiter. We show here that limited but useful measurements of ammonia can be made with small telescopes and equipment available to many amateur astronomers. By comparing images that show absorption due to ammonia and methane gases, we can determine the variation in the amount of ammonia above Jupiter’s cloud tops. We’ve compared our small telescope measurements to those from large professional telescopes and found similar results on the distribution of ammonia. Our observation method means that non-professional observers can fill observational gaps and provide context for professional observing campaigns.
+
+## Example Observation
 
 ![Test](https://github.com/smhill001/Jupiter_NH3_Analysis_P3/blob/main/Analysis%20Data/L3%20Plots/2023-10-05-0459_9-Jupiter_L3fNH3_S0_C0_Sys3_N45-S45_Lon258-348.png)
 
