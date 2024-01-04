@@ -1,4 +1,4 @@
-The scientific approach used for these observations is best described in the current preprint [Hill et al. (2023)](https://arxiv.org/ftp/arxiv/papers/2311/2311.16422.pdf). This reference and additional conference papers are listed in the bibliography below.
+The scientific approach used for these observations is fully described in the preprint [Hill et al. (2023)](https://arxiv.org/ftp/arxiv/papers/2311/2311.16422.pdf). This reference and additional conference papers are listed in the bibliography below.
 
 Hill, S. M., Irwin, P. G. J., Alexander, C., & Rogers, J. H. (2023). Spatial Variations of Jovian Tropospheric Ammonia via Ground-Based Imaging, arXiv:2311.16422. Retrieved from https://ui.adsabs.harvard.edu/abs/2023arXiv231116422H doi:10.48550/arXiv.2311.16422
 
