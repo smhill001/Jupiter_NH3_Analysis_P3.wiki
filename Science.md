@@ -4,9 +4,8 @@ The observational technique uses in-band measurements of methane (619 nm) and am
 
 ## Recent Results
 
-![AGU Poster](https://github.com/smhill001/Jupiter_NH3_Analysis_P3/blob/main/Hill%20AGU%202023%20Poster%20V4%20-%20big.jpg)
-
 *Poster from the 2023 Fall American Geophysical Union.*
+![AGU Poster](https://github.com/smhill001/Jupiter_NH3_Analysis_P3/blob/main/Hill%20AGU%202023%20Poster%20V4%20-%20big.jpg)
 
 ## Bibliography
 
