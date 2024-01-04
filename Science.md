@@ -1,4 +1,4 @@
-##Observational Technique
+## Observational Technique
 
 The observational technique uses in-band measurements of methane (619 nm) and ammonia (646 nm) closely spaced in the red region of the optical spectrum. When divided by adjacent continuum measurements and calibrated, one can obtain the opacity in each of these molecular cloud bands above Jupiter's effective cloud tops. Since methane abundance is constant, the opacities can be compared to yield the ammonia abundance. The scientific approach is fully described in the preprint [Hill et al. (2023)](https://arxiv.org/ftp/arxiv/papers/2311/2311.16422.pdf). This reference and additional conference papers are listed in the bibliography below.
 
